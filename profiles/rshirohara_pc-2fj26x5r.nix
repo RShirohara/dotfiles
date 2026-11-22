@@ -39,12 +39,11 @@
           ../apps/io.pypa.virtualenv
           ../apps/me.proton.pass.cli
           ../apps/net.php
-          ../apps/org.gnupg
-          ../apps/org.gnupg/platforms/darwin.nix
           ../apps/org.nodejs
           ../apps/org.python
           ../apps/org.rust-lang.cargo
           ../apps/org.rust-lang.rustup
+          ../apps/org.sequoia-pgp.sq
           ../apps/org.zsh
           ../apps/rs.starship
           ../apps/sh.nushell
