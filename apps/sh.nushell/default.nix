@@ -50,6 +50,7 @@
       (create_set_title_pre_prompt)
     ]
   '';
+  programs.nushell.loadSessionVariables = false;
   programs.nushell.settings = {
     bracketed_paste = true;
     color_config = {
