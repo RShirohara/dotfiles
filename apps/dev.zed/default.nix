@@ -87,11 +87,12 @@
     ui_font_family = ".SystemUIFont";
   };
 
-  programs.nushell.extraConfig = ''
+  programs.nushell.extraEnv = ''
     if ($env | default null "TERM_PROGRAM" | get "TERM_PROGRAM") == "zed" {
       # Fix path resolving order on zed terminal.
       $env.PATH = (
         $env.PATH
+        | split row (char esep)
         | prepend [
           $"($env.HOME)/.nix-profile/bin",
           "/nix/var/nix/profiles/default/bin"
