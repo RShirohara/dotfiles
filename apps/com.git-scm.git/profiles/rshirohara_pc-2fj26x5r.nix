@@ -7,7 +7,7 @@
         gpg.format = "ssh";
         user.email = "rshirohara@third-branches.net";
         user.name = "Ray Shirohara";
-        user.signingKey = "${config.home.homeDirectory}/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/PublicKeys/6390a366c8054c35f280aab9748a04f4.pub";
+        user.signingKey = "${config.home.homeDirectory}/.ssh/5e1edfec7805d0a3399f3db115477abd.pub";
       };
     }
     {
@@ -17,7 +17,7 @@
         gpg.format = "ssh";
         user.email = "rshirohara@third-branches.net";
         user.name = "Ray Shirohara";
-        user.signingKey = "${config.home.homeDirectory}/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/PublicKeys/6390a366c8054c35f280aab9748a04f4.pub";
+        user.signingKey = "${config.home.homeDirectory}/.ssh/5e1edfec7805d0a3399f3db115477abd.pub";
       };
     }
   ];
