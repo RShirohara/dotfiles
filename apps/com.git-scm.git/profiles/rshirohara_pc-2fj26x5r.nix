@@ -7,7 +7,7 @@
         gpg.format = "ssh";
         user.email = "rshirohara@third-branches.net";
         user.name = "Ray Shirohara";
-        user.signingKey = "${config.home.homeDirectory}/.ssh/5e1edfec7805d0a3399f3db115477abd.pub";
+        user.signingKey = "key::ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKUCYmaXtzUU4siJbavb03o6Hy8y3kD2IOJ4i6WgRv2KJ6iJwYdNi2TivLCrFpN/xXSa+iTyBYNJS1XJK3j6V2Y=";
       };
     }
     {
@@ -17,7 +17,7 @@
         gpg.format = "ssh";
         user.email = "rshirohara@third-branches.net";
         user.name = "Ray Shirohara";
-        user.signingKey = "${config.home.homeDirectory}/.ssh/5e1edfec7805d0a3399f3db115477abd.pub";
+        user.signingKey = "key::ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBKUCYmaXtzUU4siJbavb03o6Hy8y3kD2IOJ4i6WgRv2KJ6iJwYdNi2TivLCrFpN/xXSa+iTyBYNJS1XJK3j6V2Y=";
       };
     }
   ];
