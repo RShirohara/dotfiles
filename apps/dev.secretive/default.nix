@@ -11,6 +11,7 @@
   programs.ssh.settings = {
     "*" = {
       IdentityAgent = "${config.home.homeDirectory}/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh";
+      KexAlgorithms = "^mlkem768x25519-sha256,sntrup761x25519-sha512";
     };
   };
 }
